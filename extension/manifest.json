@@ -37,6 +37,11 @@
 			],
 			"js": ["cas-autofill.js"],
 			"run_at": "document_end"
+		},
+		{
+			"matches": ["*://kam-septim-fe.is.cuni.cz/*"],
+			"js": ["septim-autologin.js"],
+			"run_at": "document_start"
 		}
 	],
 	"declarative_net_request": {
