@@ -49,6 +49,9 @@ https://github.com/user-attachments/assets/4b87b310-fcec-422c-99b8-6d35ac3f6be5
 - caching: script will know when the next session will be created, and will use this as cache validity
 - .service file
 - add option to disable cache
+- refactor duplicite decrypt method
+- use same prefix for debug prints through the extension and add debug toggle
+- add better popup including enable/disable toggles
 
 ## Issues
 - direct download links like https://is.cuni.cz/studium/?ABc01DEfG are redirected to SIS main page
