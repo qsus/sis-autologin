@@ -46,7 +46,7 @@ SIS load with cleared browser cache, and then with cache (equivalent to opening 
 https://github.com/user-attachments/assets/4b87b310-fcec-422c-99b8-6d35ac3f6be5
 
 ## TODO
-- caching: script will know when the next session will be created, and will use this as cache validity
+- caching: script will know when the next session will be created, and will use this as cache validity, Cache-Control: max-age=0, stale-while-revalidate=3600
 - .service file
 - add option to disable cache
 - refactor duplicite decrypt method
