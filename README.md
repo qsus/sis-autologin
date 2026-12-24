@@ -52,6 +52,7 @@ https://github.com/user-attachments/assets/4b87b310-fcec-422c-99b8-6d35ac3f6be5
 - refactor duplicite decrypt method
 - use same prefix for debug prints through the extension and add debug toggle
 - add better popup including enable/disable toggles
+- add cas autofill to https://idp.cuni.cz/cas/login
 
 ## Issues
 - direct download links like https://is.cuni.cz/studium/?ABc01DEfG are redirected to SIS main page
